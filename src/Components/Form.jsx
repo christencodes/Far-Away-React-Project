@@ -21,8 +21,6 @@ export default function Form({ classes, onAddItems, onDeleteItems }) {
     //move form back to initial state
     setUserDescription("");
     setQuantity(1);
-
-    console.log(newPackingitem);
   }
 
   return (
